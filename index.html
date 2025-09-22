@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>사과 게임</title>
+    <meta
+      name="description"
+      content="떨어지는 사과를 바구니로 받아 점수를 올려보세요!"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>사과 게임</h1>
+      <div class="ui">
+        <span class="pill">점수: <strong id="score">0</strong></span>
+        <span class="pill">최고: <strong id="best">0</strong></span>
+        <span class="pill" id="status" style="display: none">상태</span>
+        <button id="restart" class="btn">다시 시작</button>
+      </div>
+      <canvas
+        id="game"
+        width="480"
+        height="720"
+        aria-label="사과 게임 캔버스"
+      ></canvas>
+      <p class="hint">← → 또는 A/D 키로 바구니를 움직이세요</p>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
